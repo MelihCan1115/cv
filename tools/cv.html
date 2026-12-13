@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Melih Can Kök — CV</title>
+<style>
+@font-face{font-family:"Big Shoulders Display";font-weight:800;src:url(../assets/fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:800;src:url(../assets/fonts/big-shoulders-display-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(../assets/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(../assets/fonts/ibm-plex-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(../assets/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(../assets/fonts/ibm-plex-sans-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;src:url(../assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;src:url(../assets/fonts/ibm-plex-mono-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA}
+@page{size:A4;margin:11mm 13mm}
+*{box-sizing:border-box}
+:root{--ink:#111412;--ink2:#2c322e;--muted:#5a625c;--line:#cfd2c8;--acc:#0a5a6e}
+body{margin:0;font:400 8.9pt/1.38 "IBM Plex Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact}
+h1{font:800 38pt/.95 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0;padding-top:.14em;letter-spacing:0}
+.role{font:400 9pt "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:6px 0 4px}
+.contact{font:400 7.4pt "IBM Plex Mono",monospace;color:var(--muted);margin:0 0 8px}
+.contact span+span::before{content:"·";margin:0 7px}
+header{border-bottom:1.5px solid var(--ink);padding-bottom:9px;margin-bottom:9px}
+.grid{display:grid;grid-template-columns:1fr 60mm;gap:0 10mm}
+h2{font:400 8pt "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);margin:0 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+section{margin-bottom:9px}
+.job{margin-bottom:8px;break-inside:avoid}
+.job h3{font:600 10pt "IBM Plex Sans",sans-serif;margin:0}
+.job .meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:8.4pt}
+.job .meta b{font-weight:400;color:var(--ink2)}
+.job .meta h3{color:var(--ink)}
+ul{margin:3px 0 0;padding-left:12px}
+li{margin-bottom:1.5px;color:var(--ink2)}
+p{margin:0 0 5px;color:var(--ink2)}
+.side section ul{list-style:none;padding:0}
+.side li{padding:0}
+.side .k{font:600 8.3pt "IBM Plex Sans";color:var(--ink);margin-top:5px;display:block}
+.edu{margin-bottom:6px}.edu b{font-weight:600;display:block}.edu span{color:var(--muted);font-size:8.4pt;display:block}
+.cert{margin-bottom:4px;font-size:8.4pt;line-height:1.35}.cert b{font-weight:600}.cert span{color:var(--muted);display:block}
+</style></head>
+<body>
+<header>
+  <h1>Melih Can Kök</h1>
+  <p class="role">Software &amp; AI Engineer · M.Sc. Researcher · Konya, Türkiye</p>
+  <p class="contact"><span>mcan.kok.1115@gmail.com</span><span>melihcan1115.github.io/cv</span><span>github.com/MelihCan1115</span><span>linkedin.com/in/melih-can-kok</span></p>
+  <p style="margin:0">Electrical-electronics and computer engineer. Founder of PenguSoftech, building software and AI products. My M.Sc. thesis studies reinforcement-learning-based jammer localization and trajectory optimization for autonomous UAVs in GPS-denied environments. I aim to bring autonomous AI to domestic defense and aerospace technology.</p>
+</header>
+
+<div class="grid">
+<main>
+  <section><h2>Experience</h2>
+    <div class="job"><div class="meta"><h3>Founder, PenguSoftech</h3><span>Jul 2025 — Present</span></div><div class="meta"><b>Software and AI product studio · Konya, remote</b></div>
+      <ul><li>Lead engineering on TactiCS, a tactical knowledge and operational awareness platform (Flutter, Android first).</li><li>Build mobile apps and backend systems; run the studio's long-term technology bets.</li></ul></div>
+    <div class="job"><div class="meta"><h3>R&amp;D Engineer, MERLAB</h3><span>Feb 2025 — Jun 2025</span></div><div class="meta"><b>Full-time · Konya</b></div>
+      <ul><li>Built the embedded interface system for the TÜBİTAK 2209 Automatic Weighing and Sorting System.</li><li>Designed the Windows Forms application for the TÜBİTAK 2215 Milk Analysis System (monitoring, logging, visualization).</li><li>Integrated UART communication with a local MS SQL Server database (C#, C, STM32).</li></ul></div>
+    <div class="job"><div class="meta"><h3>R&amp;D Engineering Intern, Elfatek Elektronik</h3><span>Feb 2024 — May 2024</span></div><div class="meta"><b>Konya</b></div>
+      <ul><li>Developed a CAN-bus radio prototype; optimized audio processing on STM32 with a MEMS microphone.</li><li>Built a Bluetooth digital-to-analog audio path with ESP32 and MAX98357A over I2S.</li><li>Made an Arduino Pro Micro macro keyboard with a Windows companion app; helped assemble and test SMT PCB prototypes with 2,000+ components.</li></ul></div>
+    <div class="job"><div class="meta"><h3>Computer Engineering Intern, Payna Yazılım</h3><span>Jul 2023</span></div><div class="meta"><b>Istanbul</b></div>
+      <ul><li>Worked on a Firebase-backed mobile app for trade-fair staff scheduling, promotion and customer management; Android UI in Kotlin, then the move to Flutter.</li></ul></div>
+    <div class="job"><div class="meta"><h3>Computer Engineering Intern, Medibim Medikal Bilişim</h3><span>Jul — Aug 2023</span></div><div class="meta"><b>Istanbul</b></div>
+      <ul><li>Mobile development with Flutter.</li></ul></div>
+  </section>
+
+  <section><h2>Selected projects</h2>
+    <div class="job"><h3>GPS-denied UAV navigation &amp; jammer localization (M.Sc. thesis)</h3><ul><li>Reinforcement learning for jammer position estimation and UAV trajectory optimization. Selçuk University, 2025–2027.</li></ul></div>
+    <div class="job"><h3>Low-cost 3D printer (B.Sc. thesis) — 2nd place, Faculty of Technology Project Exhibition 2023</h3><ul><li>Designed and built a cheaper prototype matching the print quality of a high-cost reference printer.</li></ul></div>
+    <div class="job"><h3>ID-card reading with image processing (B.Sc. thesis)</h3><ul><li>Computer engineering thesis, delivered together with the Oyun Rehberim mobile app.</li></ul></div>
+  </section>
+</main>
+
+<aside class="side">
+  <section><h2>Education</h2>
+    <div class="edu"><b>M.Sc. Computer Engineering (thesis)</b><span>Selçuk University · 2025 — 2027 (exp.)</span><span>GPA 96.42 / 100</span></div>
+    <div class="edu"><b>B.Sc. Computer Engineering (double major)</b><span>Selçuk University · 2021 — 2025</span></div>
+    <div class="edu"><b>B.Sc. Electrical-Electronics Eng.</b><span>Selçuk University · 2019 — 2024</span><span>GPA 3.34 / 4 · High Honor</span></div>
+  </section>
+  <section><h2>Skills</h2>
+    <b class="k">Languages</b><p>C#, C, C++, Python, Go, Dart, Objective-C</p>
+    <b class="k">Apps &amp; backend</b><p>Flutter, Kotlin, Firebase, MS SQL Server, Windows Forms</p>
+    <b class="k">Embedded &amp; hardware</b><p>STM32, ESP32, Arduino, UART, I2S, CAN, PCB / SMD, Proteus</p>
+    <b class="k">AI &amp; simulation</b><p>PyTorch, reinforcement learning, Unity, Unreal Engine</p>
+    <b class="k">Tools</b><p>Git, STM32CubeIDE, Espressif-IDE</p>
+  </section>
+  <section><h2>Certificates &amp; awards</h2>
+    <div class="cert"><b>Datathon 2026</b> (team leader)<span>BTK Akademi, Google · Jun 2026</span></div>
+    <div class="cert"><b>AI &amp; Machine Learning module</b><span>YÖK Data Analysis School · Jun 2026</span></div>
+    <div class="cert"><b>TEI Aviation Engine School</b><span>TEI – TUSAŞ · 17 weeks · Jun 2024</span></div>
+    <div class="cert"><b>Arduino 401</b><span>Turkcell Geleceği Yazanlar · May 2024</span></div>
+    <div class="cert"><b>Circuit design with Proteus</b><span>BTK Akademi · Dec 2023</span></div>
+    <div class="cert"><b>App Development with Flutter</b><span>Google Digital Garage · Apr 2023</span></div>
+    <div class="cert"><b>2nd place, Project Exhibition</b><span>Selçuk Univ. Faculty of Technology · Jan 2023</span></div>
+  </section>
+  <section><h2>Languages</h2><p>Turkish: native<br>English: B1</p></section>
+</aside>
+</div>
+</body></html>

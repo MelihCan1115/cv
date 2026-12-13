@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Melih Can Kök — Software &amp; AI Engineer · UAV Researcher</title>
+<meta name="description" content="Software and AI engineer, founder of PenguSoftech, and M.Sc. researcher on GPS-denied UAV navigation and jammer localization. Embedded systems, mobile apps, reinforcement learning.">
+<meta name="author" content="Melih Can Kök">
+<meta name="theme-color" content="#06090C">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://melihcan1115.github.io/cv/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Melih Can Kök — Software &amp; AI Engineer · UAV Researcher">
+<meta property="og:description" content="I build software that keeps working when the signal doesn't.">
+<meta property="og:url" content="https://melihcan1115.github.io/cv/">
+<meta property="og:image" content="https://melihcan1115.github.io/cv/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>
+/* Language is chosen before first paint. The site is dark-only on purpose. */
+(function(){try{
+  var l=localStorage.getItem('mck-lang');
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q==='tr'||q==='en'){l=q;}
+  if(l==='tr'){document.documentElement.setAttribute('lang','tr');}
+}catch(e){}
+document.documentElement.classList.add('js');})();
+</script>
+
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Melih Can Kök",
+  "url": "https://melihcan1115.github.io/cv/",
+  "jobTitle": "Software and AI Engineer",
+  "image": "https://melihcan1115.github.io/cv/assets/melih-720.jpg",
+  "description": "Founder of PenguSoftech and M.Sc. researcher on GPS-denied UAV navigation and jammer localization.",
+  "worksFor": { "@type": "Organization", "name": "PenguSoftech", "url": "https://melihcan1115.github.io/" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Selçuk University" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR" },
+  "knowsAbout": ["Reinforcement learning", "Autonomous UAVs", "Embedded systems", "Flutter", "Go", "C#", "Python"],
+  "sameAs": ["https://github.com/MelihCan1115", "https://www.linkedin.com/in/melih-can-kok/"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main" data-i="skip">Skip to content</a>
+
+<header class="bar">
+  <a class="prompt mono" href="#top" aria-label="melih@gcs:~$ — Melih Can Kök, back to top"><b>melih</b>@gcs:~$<i class="caret" aria-hidden="true"></i></a>
+  <nav aria-label="Primary">
+    <a href="#about"><u>./</u><span data-i="nav.about">about</span></a>
+    <a href="#research"><u>./</u><span data-i="nav.research">research</span></a>
+    <a href="#experience"><u>./</u><span data-i="nav.experience">experience</span></a>
+    <a href="#projects"><u>./</u><span data-i="nav.projects">projects</span></a>
+    <a href="#stack"><u>./</u><span data-i="nav.stack">stack</span></a>
+    <a href="#education"><u>./</u><span data-i="nav.education">education</span></a>
+    <a href="#contact"><u>./</u><span data-i="nav.contact">contact</span></a>
+  </nav>
+  <div class="tools">
+    <button id="open-pal" class="btn-ghost" type="button" aria-label="Open command palette" data-i-aria="pal.open"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+    <button id="lang" class="btn-ghost mono" type="button" aria-label="TR: switch language to Turkish" data-i-aria="lang.aria">TR</button>
+  </div>
+</header>
+
+<div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<main id="main">
+
+<!-- ───────── HERO ───────── -->
+<section class="hero" id="top" aria-labelledby="h-name">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="hud mono" aria-hidden="true">
+    <div class="hud-title" data-i="hud.title">Live demo: GPS-denied localization</div>
+    <dl>
+      <div><dt>GPS</dt><dd class="bad">DENIED</dd></div>
+      <div><dt>UAV</dt><dd>5</dd></div>
+      <div><dt>FIX</dt><dd id="hud-fix">SEARCHING</dd></div>
+      <div><dt>ERR</dt><dd id="hud-err">— m</dd></div>
+    </dl>
+  </div>
+  <p class="hint mono" aria-hidden="true" data-i="hud.hint">Move your cursor. You are the jammer.</p>
+
+  <div class="wrap hero-copy">
+    <p class="kicker mono"><span>$</span> whoami</p>
+    <h1 id="h-name">Melih Can Kök</h1>
+    <p class="tagline" data-i="hero.tag">I build software that keeps working <em>when the signal doesn't.</em></p>
+    <dl class="who mono">
+      <div><dt>role</dt><dd data-i="who.role">Software &amp; AI engineer</dd></div>
+      <div><dt>now</dt><dd data-i="who.now">M.Sc. thesis · Founder @ PenguSoftech</dd></div>
+      <div><dt>focus</dt><dd data-i="who.focus">GPS-denied UAV navigation, jammer localization</dd></div>
+      <div><dt>stack</dt><dd>Flutter · Go · Python · C# · STM32</dd></div>
+      <div><dt>base</dt><dd data-i="who.base">Konya, Türkiye</dd></div>
+    </dl>
+    <p class="cta">
+      <a class="btn" href="assets/cv/Melih-Can-Kok-CV.pdf" download data-i="hero.cv">Download CV</a>
+      <a class="btn alt" href="#projects" data-i="hero.proj">View projects</a>
+      <a class="btn alt" href="https://github.com/MelihCan1115" target="_blank" rel="me noopener">GitHub ↗</a>
+    </p>
+  </div>
+</section>
+
+<!-- ───────── ABOUT ───────── -->
+<section class="sec" id="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ cat about.md</p>
+      <h2 id="h-about" data-i="about.title">About</h2>
+    </header>
+    <div class="about reveal">
+      <div class="prose">
+        <p class="lead" data-i="about.p1">I'm a software engineer and M.Sc. researcher with an electrical-electronics and computer engineering background.</p>
+        <p data-i="about.p2">I run PenguSoftech, a software and AI product studio, and build TactiCS there. In parallel I'm doing my master's in computer engineering, working on drones that keep flying when GPS goes dark and on locating the jammers that cause it.</p>
+        <p data-i="about.p3">I started in electronics, so I think in whole systems: signal, sensor, firmware, backend, app.</p>
+      </div>
+      <div class="aside">
+      <figure class="portrait">
+        <picture>
+          <source type="image/webp" srcset="assets/melih-360.webp 360w, assets/melih-720.webp 720w" sizes="(max-width:760px) 60vw, 360px">
+          <img src="assets/melih-360.jpg" srcset="assets/melih-360.jpg 360w, assets/melih-720.jpg 720w" sizes="(max-width:760px) 60vw, 360px" width="360" height="360" loading="lazy" decoding="async" alt="Portrait of Melih Can Kök, smiling, wearing glasses and a light hoodie">
+        </picture>
+      </figure>
+      <dl class="facts mono">
+        <div><dt data-i="f.studio">Studio</dt><dd><a href="https://melihcan1115.github.io/" target="_blank" rel="noopener">PenguSoftech ↗</a></dd></div>
+        <div><dt data-i="f.uni">University</dt><dd>Selçuk University</dd></div>
+        <div><dt data-i="f.lang">Languages</dt><dd data-i="f.langv">Turkish (native) · English (B1)</dd></div>
+        <div><dt data-i="f.goal">Goal</dt><dd data-i="f.goalv">Autonomous AI for defense and aerospace</dd></div>
+      </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── RESEARCH ───────── -->
+<section class="sec" id="research" aria-labelledby="h-research">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ ./research --gps-denied</p>
+      <h2 id="h-research" data-i="res.title">Research</h2>
+    </header>
+    <article class="flag reveal">
+      <h3 data-i="res.h">GPS-denied UAV navigation &amp; jammer localization</h3>
+      <div class="cols">
+        <div>
+          <p data-i="res.p1">My M.Sc. thesis at Selçuk University (2025–2027) uses reinforcement learning to localize a signal jammer and optimize UAV trajectories when GPS is unavailable.</p>
+          <p data-i="res.p2">The animation at the top of this page is a toy trilateration model with a particle filter, written for this site. It is not thesis code. It shows the shape of the problem: noisy range measurements, a hidden source, and vehicles that move to see it better.</p>
+        </div>
+        <div>
+          <p class="meta mono" data-i="res.meta">Working title: Reinforcement-Learning-Based Jammer Localization and Trajectory Optimization for Autonomous UAVs</p>
+          <p class="tags mono"><span>Reinforcement learning</span><span>Autonomous UAVs</span><span>Localization</span><span>PyTorch</span></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ───────── EXPERIENCE ───────── -->
+<section class="sec" id="experience" aria-labelledby="h-exp">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ git log --career</p>
+      <h2 id="h-exp" data-i="exp.title">Experience</h2>
+    </header>
+
+    <article class="job reveal">
+      <p class="when mono" data-i="exp1.when">Jul 2025 — Present</p>
+      <div class="what"><h3 data-i="exp1.role">Founder</h3><p class="org">PenguSoftech <span data-i="exp1.org">· Konya, remote</span></p></div>
+      <div class="how">
+        <p data-i="exp1.p">Product studio for software and AI. I lead engineering on TactiCS, mobile apps and backend systems, and run the studio's long-term technology bets.</p>
+        <p class="tags mono"><span>Flutter</span><span>Go</span><span>Backend</span><span>AI</span></p>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <p class="when mono" data-i="exp2.when">Feb 2025 — Jun 2025</p>
+      <div class="what"><h3 data-i="exp2.role">R&amp;D Engineer</h3><p class="org">MERLAB <span data-i="exp2.org">· Full-time, Konya</span></p></div>
+      <div class="how">
+        <ul>
+          <li data-i="exp2.l1">Built the embedded interface system for the TÜBİTAK 2209 Automatic Weighing and Sorting System.</li>
+          <li data-i="exp2.l2">Designed the Windows Forms application for the TÜBİTAK 2215 Milk Analysis System, with monitoring, logging and visualization.</li>
+          <li data-i="exp2.l3">Integrated UART communication with a local MS SQL Server database.</li>
+        </ul>
+        <p class="tags mono"><span>C#</span><span>C</span><span>STM32</span><span>UART</span><span>MS SQL</span></p>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <p class="when mono" data-i="exp3.when">Feb 2024 — May 2024</p>
+      <div class="what"><h3 data-i="exp3.role">R&amp;D Engineering Intern</h3><p class="org">Elfatek Elektronik <span data-i="exp3.org">· Konya</span></p></div>
+      <div class="how">
+        <ul>
+          <li data-i="exp3.l1">Developed a CAN-bus radio prototype.</li>
+          <li data-i="exp3.l2">Optimized audio processing with an STM32 and a MEMS microphone.</li>
+          <li data-i="exp3.l3">Built a Bluetooth digital-to-analog audio path with an ESP32 and a MAX98357A over I2S.</li>
+          <li data-i="exp3.l4">Made an Arduino Pro Micro macro keyboard with a Windows companion app. Helped assemble and test SMT PCB prototypes with 2,000+ components.</li>
+        </ul>
+        <p class="tags mono"><span>STM32</span><span>ESP32</span><span>I2S</span><span>CAN</span><span>PCB / SMD</span></p>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <p class="when mono" data-i="exp4.when">Jul 2023</p>
+      <div class="what"><h3 data-i="exp4.role">Computer Engineering Intern</h3><p class="org">Payna Yazılım <span data-i="exp4.org">· Istanbul</span></p></div>
+      <div class="how">
+        <p data-i="exp4.p">Worked on a mobile app that digitizes appointments, promotion and customer management for trade-fair staff. Started with Android UI in Kotlin, then helped move it to Flutter, with Firebase for cloud data and sync.</p>
+        <p class="tags mono"><span>Flutter</span><span>Kotlin</span><span>Firebase</span></p>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <p class="when mono" data-i="exp5.when">Jul 2023 — Aug 2023</p>
+      <div class="what"><h3 data-i="exp5.role">Computer Engineering Intern</h3><p class="org">Medibim Medikal Bilişim <span data-i="exp5.org">· Istanbul</span></p></div>
+      <div class="how">
+        <p data-i="exp5.p">Mobile development with Flutter.</p>
+        <p class="tags mono"><span>Flutter</span><span>Dart</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ───────── PROJECTS (dynamic) ───────── -->
+<section class="sec" id="projects" aria-labelledby="h-proj">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ ls -l ~/projects</p>
+      <h2 id="h-proj" data-i="proj.title">Projects</h2>
+    </header>
+    <div class="filters mono reveal" role="group" aria-label="Filter projects" id="filters">
+      <button type="button" data-f="all" aria-pressed="true" data-i="fl.all">all</button>
+      <button type="button" data-f="product" aria-pressed="false" data-i="fl.product">product</button>
+      <button type="button" data-f="ai" aria-pressed="false">ai / ml</button>
+      <button type="button" data-f="tools" aria-pressed="false" data-i="fl.tools">tools</button>
+      <button type="button" data-f="hardware" aria-pressed="false" data-i="fl.hardware">hardware</button>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="more reveal" id="more" hidden>
+      <p class="mono more-h" data-i="more.h">Also on GitHub</p>
+      <ul id="more-list"></ul>
+    </div>
+    <noscript><p><a href="https://github.com/MelihCan1115?tab=repositories">github.com/MelihCan1115</a></p></noscript>
+  </div>
+</section>
+
+<!-- ───────── STACK ───────── -->
+<section class="sec" id="stack" aria-labelledby="h-stack">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ cat stack.txt</p>
+      <h2 id="h-stack" data-i="stack.title">Stack</h2>
+    </header>
+    <div class="stack reveal">
+      <div><h3 class="mono" data-i="st.lang">Languages</h3><ul><li>C#</li><li>C</li><li>C++</li><li>Python</li><li>Go</li><li>Dart</li><li>Objective-C</li></ul></div>
+      <div><h3 class="mono" data-i="st.app">Apps &amp; backend</h3><ul><li>Flutter</li><li>Kotlin</li><li>Firebase</li><li>MS SQL Server</li><li>Windows Forms</li></ul></div>
+      <div><h3 class="mono" data-i="st.emb">Embedded &amp; hardware</h3><ul><li>STM32</li><li>ESP32</li><li>Arduino</li><li>UART · I2S · CAN</li><li>PCB / SMD</li><li>Proteus</li></ul></div>
+      <div><h3 class="mono" data-i="st.ai">AI &amp; simulation</h3><ul><li>PyTorch</li><li data-i="st.rl">Reinforcement learning</li><li>Unity</li><li>Unreal Engine</li></ul></div>
+      <div><h3 class="mono" data-i="st.tools">Tools</h3><ul><li>Git</li><li>STM32CubeIDE</li><li>Espressif-IDE</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── EDUCATION ───────── -->
+<section class="sec" id="education" aria-labelledby="h-edu">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ ls ~/education ~/credentials</p>
+      <h2 id="h-edu" data-i="edu.title">Education &amp; credentials</h2>
+    </header>
+
+    <div class="two">
+      <div>
+        <article class="edu reveal">
+          <p class="when mono" data-i="e1.when">2025 — 2027 (expected)</p>
+          <h3 data-i="e1.h">M.Sc. Computer Engineering (thesis)</h3>
+          <p class="org" data-i="e1.o">Selçuk University · GPA 96.42 / 100</p>
+        </article>
+        <article class="edu reveal">
+          <p class="when mono">2021 — 2025</p>
+          <h3 data-i="e2.h">B.Sc. Computer Engineering (double major)</h3>
+          <p class="org" data-i="e2.o">Selçuk University</p>
+        </article>
+        <article class="edu reveal">
+          <p class="when mono">2019 — 2024</p>
+          <h3 data-i="e3.h">B.Sc. Electrical-Electronics Engineering</h3>
+          <p class="org" data-i="e3.o">Selçuk University · GPA 3.34 / 4 · High Honor</p>
+        </article>
+      </div>
+
+      <ol class="certs reveal" aria-label="Certificates and awards">
+        <li><span class="mono">Jun 2026</span><b>Datathon 2026</b><i data-i="c1">BTK Akademi, Google, Turkish Entrepreneurship Foundation · participant, team leader</i></li>
+        <li><span class="mono">Jun 2026</span><b data-i="c2b">AI &amp; Machine Learning module</b><i data-i="c2">YÖK Data Analysis School · Marmara Univ. with METU, ITU, Boğaziçi</i></li>
+        <li><span class="mono">Jun 2024</span><b data-i="c3b">TEI Aviation Engine School</b><i data-i="c3">TEI – TUSAŞ Engine Industries · 17-week program</i></li>
+        <li><span class="mono">May 2024</span><b>Arduino 401</b><i data-i="c4">Turkcell Geleceği Yazanlar</i></li>
+        <li><span class="mono">Dec 2023</span><b data-i="c5b">Circuit design with Proteus</b><i>BTK Akademi</i></li>
+        <li><span class="mono">Apr 2023</span><b data-i="c6b">App Development with Flutter</b><i>Google Digital Garage</i></li>
+        <li><span class="mono">Jan 2023</span><b data-i="c7b">2nd place, Project Exhibition</b><i data-i="c7">Selçuk University Faculty of Technology, Electrical-Electronics</i></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── CONTACT / SHARE ───────── -->
+<section class="sec contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="cmd mono">$ ./contact --full-signal</p>
+      <h2 id="h-contact" data-i="ct.title">Full signal.</h2>
+    </header>
+    <div class="ct-grid">
+      <div>
+        <p class="big reveal" data-i="ct.p">Working on something where autonomy, AI or embedded software matters? I'd like to hear about it.</p>
+        <p class="links reveal">
+          <a class="btn" data-mail href="#" aria-label="Email Melih Can Kök"><span data-mail-text>Email</span></a>
+          <a class="btn alt" href="https://www.linkedin.com/in/melih-can-kok/" rel="me noopener" target="_blank">LinkedIn ↗</a>
+          <a class="btn alt" href="https://github.com/MelihCan1115" rel="me noopener" target="_blank">GitHub ↗</a>
+        </p>
+        <p class="links reveal">
+          <button class="btn alt" id="vcard" type="button" data-i="ct.vcard">Save contact (.vcf)</button>
+          <button class="btn alt" id="copy" type="button" data-i="ct.copy">Copy link</button>
+          <a class="btn alt" href="assets/cv/Melih-Can-Kok-CV.pdf" download data-i="hero.cv">Download CV</a>
+        </p>
+        <noscript><p class="mono">mcan.kok.1115 [at] gmail.com</p></noscript>
+      </div>
+      <figure class="qr reveal">
+        <img src="assets/qr-cv.svg" width="200" height="200" alt="QR code linking to melihcan1115.github.io/cv">
+        <figcaption class="mono"><span data-i="qr.cap">Scan to open this page</span><br>melihcan1115.github.io/cv</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="mono">© <span id="yr">2026</span> Melih Can Kök</p>
+    <p class="mono" data-i="foot.p">Hand-written HTML, CSS and JS. No framework. Fonts: Big Shoulders Display, IBM Plex Sans and Mono.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+<dialog id="pal" aria-label="Command palette">
+  <form method="dialog" class="pal-box">
+    <input id="pal-q" type="text" autocomplete="off" spellcheck="false" placeholder="Jump to…" aria-label="Search commands" data-i-ph="pal.ph" role="combobox" aria-expanded="true" aria-controls="pal-list">
+    <ul id="pal-list" role="listbox"></ul>
+    <p class="mono pal-help" data-i="pal.help">↑ ↓ to move · Enter to run · Esc to close</p>
+  </form>
+</dialog>
+
+<!-- Curated projects. Live GitHub data (stars, language, date, URL) is layered on top at runtime. -->
+<script type="application/json" id="projects-data">
+[
+  {"id":"tactics","title":"TactiCS","repo":null,"cat":"product","status":"In development","status_tr":"Geliştiriliyor",
+   "desc":"Mobile platform for learning, practicing and managing tactical utility lineups. Built at PenguSoftech.",
+   "desc_tr":"Taktik utility lineup'larını öğrenmek, pratik yapmak ve yönetmek için mobil platform. PenguSoftech'te geliştiriliyor.",
+   "tags":["Flutter","Firebase","Android"],"url":"https://melihcan1115.github.io/"},
+  {"id":"pengudective","title":"PenguDective","repo":"PenguDective","cat":"ai",
+   "desc":"Fine-tuning small language models (SLMs) for cyber threat text classification.",
+   "desc_tr":"Siber tehdit metni sınıflandırması için küçük dil modellerinin (SLM) ince ayarı.",
+   "tags":["SLM","NLP","Security"]},
+  {"id":"cyber","title":"Cyber threat text classification","repo":"cyber_threat_text_classification","cat":"ai",
+   "desc":"Master's course project: fine-tuning and evaluating language models for multi-class cyber threat intelligence categorization.",
+   "desc_tr":"Yüksek lisans dönem projesi: çok sınıflı siber tehdit istihbaratı kategorizasyonu için dil modellerinin ince ayarı ve değerlendirmesi.",
+   "tags":["NLP","Jupyter"]},
+  {"id":"sonar","title":"SONAR feature selection","repo":"sonar-ml-feature-selection","cat":"ai",
+   "desc":"Academic study on metaheuristic feature selection and machine learning optimization for SONAR signal classification.",
+   "desc_tr":"SONAR sinyal sınıflandırması için metasezgisel öznitelik seçimi ve makine öğrenmesi eniyilemesi üzerine akademik çalışma.",
+   "tags":["Feature selection","Signals","Jupyter"]},
+  {"id":"gbsg","title":"Breast cancer recurrence (ANN)","repo":"breast-cancer-recurrence-ann","cat":"ai",
+   "desc":"Shows the impact of target leakage in medical machine learning and builds a clinically realistic model on the GBSG dataset.",
+   "desc_tr":"Tıbbi makine öğrenmesinde hedef sızıntısının etkisini gösterir ve GBSG veri kümesinde klinik olarak gerçekçi bir model kurar.",
+   "tags":["ANN","Medical ML","Jupyter"]},
+  {"id":"fruit","title":"Fruit freshness classification","repo":"fruit-freshness-classification","cat":"ai",
+   "desc":"A hybrid CNN-LSTM model for fruit freshness classification.",
+   "desc_tr":"Meyve tazeliği sınıflandırması için hibrit CNN-LSTM modeli.",
+   "tags":["CNN-LSTM","Deep learning","Jupyter"]},
+  {"id":"tts","title":"Turkish syllable TTS","repo":null,"cat":"ai",
+   "desc":"A rule-based, syllable-level text-to-speech system for Turkish, written in Python.",
+   "desc_tr":"Python ile yazılmış, kural tabanlı, hece düzeyinde Türkçe konuşma sentezi sistemi.",
+   "tags":["Python","TTS"]},
+  {"id":"qr","title":"QR Code Translator","repo":"QRCodeTranslator","cat":"tools",
+   "desc":"Turns any valid URL into a QR code. Custom size, PNG or JPEG export. Plain HTML, CSS and JavaScript.",
+   "desc_tr":"Geçerli her URL'yi QR koda çevirir. Özel boyut, PNG veya JPEG dışa aktarma. Saf HTML, CSS ve JavaScript.",
+   "tags":["JavaScript","Web"]},
+  {"id":"idcard","title":"ID-card reading with image processing","repo":null,"cat":"ai","status":"B.Sc. thesis","status_tr":"Lisans tezi",
+   "desc":"Computer engineering thesis on extracting identity-card data from images, delivered with the Oyun Rehberim mobile app.",
+   "desc_tr":"Kimlik kartı verilerini görüntüden çıkaran bilgisayar mühendisliği tezi. Oyun Rehberim mobil uygulamasıyla birlikte hazırlandı.",
+   "tags":["Image processing","Mobile"]},
+  {"id":"printer","title":"Low-cost 3D printer","repo":null,"cat":"hardware","status":"2nd place · 2023","status_tr":"İkincilik · 2023",
+   "desc":"Took a high-cost 3D printer as the reference and built a cheaper prototype with the same print quality. 2nd place at the Selçuk University Faculty of Technology Project Exhibition.",
+   "desc_tr":"Yüksek maliyetli bir 3D yazıcıyı referans alıp aynı baskı kalitesinde daha uygun fiyatlı bir prototip ürettim. Selçuk Üniversitesi Teknoloji Fakültesi Proje Sergisi'nde ikincilik aldı.",
+   "tags":["Electronics","Firmware","Mechanics"]}
+]
+</script>
+
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
